@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Restaurant</h1>
+    <a href="/scalar/v1">API Docs</a>
+  </header>
+
+  <main>
+    <section id="menu-grid" class="grid"></section>
+
+    <section class="order-box">
+      <h2>Bestellung</h2>
+      <ul id="cart-list"></ul>
+      <p id="cart-total">Summe: 0,00 €</p>
+      <button id="order-btn" type="button" disabled>Bestellen</button>
+      <p id="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Restaurant Menu &amp; Order</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
